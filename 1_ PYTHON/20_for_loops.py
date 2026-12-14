@@ -22,7 +22,7 @@ for i in range(0,10,2):
 
 
 '''
-for loop with else - > an optional else is used with afor loop if the code is to be executed when the loop exhausts
+for loop with else - > an optional else is used with a for loop if the code is to be executed when the loop exhausts
 '''
 
 
